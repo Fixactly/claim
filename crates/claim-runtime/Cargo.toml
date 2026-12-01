@@ -1,0 +1,9 @@
+[package]
+name = "claim-runtime"
+description = "CLAIM Runtime: agent execution, tool calling and orchestration"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+claim-model.workspace = true

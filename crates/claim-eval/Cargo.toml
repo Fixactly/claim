@@ -1,0 +1,10 @@
+[package]
+name = "claim-eval"
+description = "CLAIM Evaluation and Model Registry: benchmarking, versioning, regression prevention"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+claim-model.workspace = true
+claim-runtime.workspace = true

@@ -1,0 +1,10 @@
+[package]
+name = "claim-learning"
+description = "CLAIM Learning Engine: experience monitoring, verification, dataset generation, distillation, LoRA"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+claim-model.workspace = true
+claim-runtime.workspace = true

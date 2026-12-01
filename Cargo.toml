@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/claim-model",
+    "crates/claim-runtime",
+    "crates/claim-learning",
+    "crates/claim-eval",
+    "crates/claim-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["Fixactly"]
+repository = "https://github.com/fixactly/claim"
+rust-version = "1.75"
+
+[workspace.dependencies]
+claim-model = { path = "crates/claim-model" }
+claim-runtime = { path = "crates/claim-runtime" }
+claim-learning = { path = "crates/claim-learning" }
+claim-eval = { path = "crates/claim-eval" }

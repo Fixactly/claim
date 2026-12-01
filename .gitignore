@@ -1,0 +1,7 @@
+/target
+*.safetensors
+*.gguf
+adapters/
+datasets/*.jsonl
+.env
+.DS_Store

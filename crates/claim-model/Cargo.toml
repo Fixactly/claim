@@ -1,0 +1,6 @@
+[package]
+name = "claim-model"
+description = "CLAIM Model: the model interface and implementations that power CLAIM agents"
+version.workspace = true
+edition.workspace = true
+license.workspace = true

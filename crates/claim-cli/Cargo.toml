@@ -1,0 +1,16 @@
+[package]
+name = "claim-cli"
+description = "CLAIM command line interface"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "claim"
+path = "src/main.rs"
+
+[dependencies]
+claim-model.workspace = true
+claim-runtime.workspace = true
+claim-learning.workspace = true
+claim-eval.workspace = true
